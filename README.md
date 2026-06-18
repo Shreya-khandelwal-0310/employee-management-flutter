@@ -1,17 +1,93 @@
-# employee_app
+# Employee Management System - Flutter App
 
-A new Flutter project.
+## Overview
 
-## Getting Started
+This repository contains the Flutter mobile application for the Employee Management System.
 
-This project is a starting point for a Flutter application.
+The application communicates with an ASP.NET Core Web API backend and allows users to manage employee records through a mobile interface.
 
-A few resources to get you started if this is your first Flutter project:
+## Features
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+* View Employees
+* Add Employee
+* Update Employee
+* Delete Employee
+* Search Employee by Name
+* Loading Indicator
+* Mobile-Friendly UI
+* Real-Time API Integration
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech Stack
+
+* Flutter
+* Dart
+* HTTP Package
+* Material Design
+
+## Screens
+
+### Employee List
+
+* View all employees
+* Search employees by name
+
+### Add Employee
+
+* Add employee name
+* Add employee department
+
+### Update Employee
+
+* Edit employee information
+
+### Delete Employee
+
+* Remove employee records
+
+## Backend Repository
+
+ASP.NET Core Web API:
+
+👉 https://github.com/Shreya-khandelwal-0310/employee-management-api
+
+## Architecture
+
+Flutter Mobile App
+↓
+HTTP Requests
+↓
+ASP.NET Core Web API
+↓
+Entity Framework Core
+↓
+PostgreSQL Database
+
+## Project Workflow
+
+1. User performs an action in Flutter App.
+2. HTTP request is sent to ASP.NET Core API.
+3. API processes the request.
+4. Entity Framework Core interacts with PostgreSQL.
+5. Updated data is returned to Flutter.
+6. UI refreshes automatically.
+
+## Learning Outcomes
+
+* Flutter UI Development
+* REST API Consumption
+* State Management using setState
+* Mobile and Backend Integration
+* CRUD Operations
+* Search Functionality Implementation
+
+## Future Improvements
+
+* User Authentication
+* Role-Based Access Control
+* Employee Profile Photos
+* Pagination
+* Cloud Deployment
+
+## Author
+
+Shreya Khandelwal
